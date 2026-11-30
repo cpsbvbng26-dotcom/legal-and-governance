@@ -1,6 +1,6 @@
 # About this entrance
 
-Last updated: 2026-11-19.
+Last updated: 2026-11-30.
 
 ## A guide
 
@@ -26,7 +26,7 @@ An adviser's advice does not involve the adviser's institution.
 The operator writes the pages and code of this repository with Claude Code (Anthropic).
 The operator checks the content and is responsible for it.
 Claude is not an author.
-How issues are given to a language model is in [Personal data](./privacy.en.md), section "Giving issues to a language model".
+From 2026-11-30, the content of an issue is given to no language model. How this is handled is in [Personal data](./privacy.en.md), section "Giving issues to a language model".
 
 ## Liability
 

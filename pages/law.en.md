@@ -1,6 +1,6 @@
 # Reading of the law
 
-Last updated: 2026-11-19.
+Last updated: 2026-11-30.
 
 This page sets out how the operator reads the law for this entrance.
 It is not legal advice and gives no guarantee.
@@ -50,10 +50,11 @@ This page draws no conclusion on whether that treatment is right in law.
 
 Article 28(1) provides: 「あらかじめ外国にある第三者への提供を認める旨の本人の同意を得なければならない。」
 Article 28(2) provides that, when seeking consent, the operator 「当該外国における個人情報の保護に関する制度、当該第三者が講ずる個人情報の保護のための措置その他当該本人に参考となるべき情報を当該本人に提供しなければならない。」
-The operator may give the title and text of an issue whose consent box is ticked to Claude (Anthropic, United States).
-The operator treats this as a provision under that article.
-The information is in [Personal data](./privacy.en.md), section "Information on the third party in a foreign country".
-Each form made for this repository links to that page from its consent box.
+From 2026-11-13 to 2026-11-29, the operator could give the title and text of an issue whose consent box was ticked to Claude (Anthropic, United States).
+The operator treated this as a provision under that article.
+The information for that period is in [Personal data](./privacy.en.md), section "Information on the third party in a foreign country".
+From 2026-11-30, the operator gives the title and text of an issue to no language model.
+The consent box was removed from every form.
 The error report form, a copy of the canonical file, links to the Disclaimer of cpsbvbng26-dotcom instead.
 This page draws no conclusion on whether the content of an issue is 「個人データ」 under that article.
 
