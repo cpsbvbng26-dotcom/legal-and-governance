@@ -1,6 +1,6 @@
 # 法務の索引
 
-最終更新：2026-11-25。
+最終更新：2026-11-30。
 
 この頁は、運営者のサイトとリポジトリの法的な枠組みを、この頁から辿るための索引です。
 索引は案内であり、規程そのものではありません。
@@ -40,7 +40,7 @@
 | [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「責任」 | 民法と消費者契約法その他の法令の定めるとおり責任を負うこと |
 | [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「人についての記載」 | 人についての記載の誤りと権利の侵害を受ける窓口 |
 | [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「情報の扱い」 | 届いた個人の情報の使い道と、開示・訂正・利用の停止・消去の求め |
-| [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「issue の中身と言語モデル」 | issue の題と本文を Claude に渡すことへの同意 |
+| [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「issue の中身と言語モデル」 | issue の中身を言語モデルに渡さないこと |
 | [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「突き合わせの受付」 | 誤りの知らせの語を、書かれた所と突き合わせる仕組み |
 | [免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「準拠法と変更」 | 日本の法令に従って解釈すること |
 
@@ -92,7 +92,7 @@
 | --- | --- |
 | [README.md](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/README.md) | 規程の一覧 |
 | [協力の条件](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/terms.md) | 費用と対価、雇用ではないこと、年齢 |
-| [個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md) | 集めるもの、利用の目的、言語モデルに渡すことへの同意 |
+| [個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md) | 集めるもの、利用の目的、言語モデルに渡さないこと |
 | [削除・訂正・開示の求め](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/requests.md) | 求め方 |
 | [法令の整理](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/law.md) | 引いた条文と、結論を出していないところ |
 | [法令の点検の記録](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/docs/legal-review-2026-11-18.md) | マージの前の点検 |

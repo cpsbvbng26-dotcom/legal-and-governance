@@ -1,6 +1,6 @@
 # Legal index
 
-Last updated: 2026-11-25.
+Last updated: 2026-11-30.
 
 This page is an index from which the legal framework of the operator's sites and repositories can be followed.
 The index is a guide, not a policy.
@@ -40,7 +40,7 @@ The sections of the Disclaimer are these.
 | [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Liability" | Liability as the Civil Code, the Consumer Contract Act and other laws provide |
 | [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Statements about people" | Where errors in statements about people, and infringements, are received |
 | [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Information" | Purposes of the personal information received, and requests to disclose, correct, stop using or erase it |
-| [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Issues and the language model" | Consent to giving the title and text of an issue to Claude |
+| [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Issues and the language model" | That the content of an issue is given to no language model |
 | [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Checked intake" | Checking the words of an error report against the place named |
 | [Disclaimer](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.en.md), section "Governing law and changes" | Interpreted under the laws of Japan |
 
@@ -92,7 +92,7 @@ The [README of research-collaboration](https://github.com/cpsbvbng26-dotcom/rese
 | --- | --- |
 | [README.en.md](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/README.en.md) | The list of policies |
 | [Terms of collaboration](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/terms.en.md) | Fees and consideration, not employment, ages |
-| [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) | What is collected, purposes, consent to giving issues to a language model |
+| [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) | What is collected, purposes, giving nothing to a language model |
 | [Requests](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/requests.en.md) | How to request |
 | [Reading of the law](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/law.en.md) | The articles quoted, and where no conclusion is drawn |
 | [Legal review](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/docs/legal-review-2026-11-18.md) (Japanese only) | The review before the merge |
